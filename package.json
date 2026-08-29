@@ -1,0 +1,17 @@
+{
+   "homepage": "https://mmsonixx.github.io/chart-libary/",
+  "dependencies": {
+    "chart.js": "^4.5.1"
+  },
+  "devDependencies": {
+    "vite": "^8.2.2"
+  }
+  ,
+  "scripts": {
+        "dev": "vite",
+        "build": "vite build --base=/chart-libary/",
+        "preview": "vite preview",
+        "deploy": "gh-pages -d dist",
+        "predeploy": "npm run build"
+    }
+}
